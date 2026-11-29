@@ -1,0 +1,96 @@
+{
+  "about": "Every external source the skills cite. Skills cite with [S:<id>]. tools/check_sources.py fills last_updated, fingerprint, final_url and checked_on.",
+  "sources": [
+    {
+      "id": "ahrefs-api-intro",
+      "publisher": "Ahrefs",
+      "title": "Ahrefs API v3: introduction",
+      "url": "https://docs.ahrefs.com/en/api/docs/introduction",
+      "kind": "official",
+      "topics": [
+        "tools",
+        "ahrefs"
+      ],
+      "final_url": "https://docs.ahrefs.com/en/api/docs/introduction",
+      "last_updated": null,
+      "fingerprint": "sha256:64e1a44d9806959e",
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "ahrefs-api-limits",
+      "publisher": "Ahrefs",
+      "title": "Ahrefs API v3: limits consumption",
+      "url": "https://docs.ahrefs.com/en/api/docs/limits-consumption",
+      "kind": "official",
+      "topics": [
+        "tools",
+        "ahrefs"
+      ],
+      "final_url": "https://docs.ahrefs.com/en/api/docs/limits-consumption",
+      "last_updated": null,
+      "fingerprint": "sha256:3fa8907befa69bf1",
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "ahrefs-api-free-tests",
+      "publisher": "Ahrefs",
+      "title": "Ahrefs API v3: free test queries",
+      "url": "https://docs.ahrefs.com/en/api/docs/free-test-queries",
+      "kind": "official",
+      "topics": [
+        "tools",
+        "ahrefs"
+      ],
+      "final_url": "https://docs.ahrefs.com/en/api/docs/free-test-queries",
+      "last_updated": null,
+      "fingerprint": "sha256:457444b8def2786d",
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "ahrefs-api-filter-syntax",
+      "publisher": "Ahrefs",
+      "title": "Ahrefs API v3: filter syntax",
+      "url": "https://docs.ahrefs.com/en/api/docs/filter-syntax",
+      "kind": "official",
+      "topics": [
+        "tools",
+        "ahrefs"
+      ],
+      "final_url": "https://docs.ahrefs.com/en/api/docs/filter-syntax",
+      "last_updated": null,
+      "fingerprint": "sha256:87964aaafb719dcf",
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "ahrefs-api-changelog",
+      "publisher": "Ahrefs",
+      "title": "Ahrefs API v3: changelog",
+      "url": "https://docs.ahrefs.com/en/api/docs/changelog",
+      "kind": "official",
+      "topics": [
+        "tools",
+        "ahrefs"
+      ],
+      "final_url": "https://docs.ahrefs.com/en/api/docs/changelog",
+      "last_updated": null,
+      "fingerprint": "sha256:08e429b0a196885c",
+      "checked_on": "2026-11-28"
+    },
+    {
+      "id": "ahrefs-mcp",
+      "publisher": "Ahrefs",
+      "title": "Ahrefs MCP: introduction",
+      "url": "https://docs.ahrefs.com/en/mcp/docs/introduction",
+      "kind": "official",
+      "topics": [
+        "tools",
+        "ahrefs",
+        "mcp"
+      ],
+      "final_url": "https://docs.ahrefs.com/en/mcp/docs/introduction",
+      "last_updated": null,
+      "fingerprint": "sha256:948157d3a61d6d93",
+      "checked_on": "2026-11-28"
+    }
+  ]
+}
