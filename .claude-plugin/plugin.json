@@ -1,0 +1,18 @@
+{
+  "name": "aeo-seo-ahrefs",
+  "version": "0.2.0",
+  "description": "Ahrefs skill for AI agents: API v3 pulls with unit tracking. Tool skill for aeo-seo.",
+  "author": {
+    "name": "Justin Brock",
+    "url": "https://github.com/jbrck"
+  },
+  "homepage": "https://github.com/jbrck/aeo-seo-ahrefs",
+  "repository": "https://github.com/jbrck/aeo-seo-ahrefs",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "ahrefs",
+    "backlinks",
+    "keywords"
+  ]
+}

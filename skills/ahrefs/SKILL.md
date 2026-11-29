@@ -1,14 +1,13 @@
 ---
 name: ahrefs
 description: "Use when pulling Ahrefs data by API or MCP. Count units."
-version: 0.1.0
-author: Justin Brock (jbrck)
 license: MIT
-platforms: [linux, macos, windows]
+compatibility: An Ahrefs API key in AHREFS_API_KEY (API-eligible plan); Python 3 (standard library); web access.
 metadata:
-  hermes:
-    tags: [seo, ahrefs, backlinks, keywords, competitors, brand-radar, api, mcp]
-    related_skills: [query-research, content-opportunities, search-program, ai-answer-audit]
+  author: Justin Brock (jbrck)
+  version: 0.2.0
+  tags: seo, ahrefs, backlinks, keywords, competitors, brand-radar, api, mcp
+  related_skills: query-research, content-opportunities, search-program, ai-answer-audit
 ---
 
 # Ahrefs
@@ -24,7 +23,7 @@ Don't use for: your own clicks, impressions, or indexing (`search-console`), cra
 
 ## Prerequisites
 - API v3 needs an eligible paid plan; other paid plans get only the free test queries. Workspace owners and admins create keys in Account settings, API keys [S:ahrefs-api-intro]. The user puts the key in `AHREFS_API_KEY`; never write it to a file or a message.
-- MCP: Ahrefs hosts a Streamable HTTP server at `https://api.ahrefs.com/mcp/mcp` for Lite plans and up. Connecting runs an OAuth consent and creates an MCP-scoped key with a default limit of 200,000 units a month; MCP calls spend the same units as the API [S:ahrefs-mcp]. Add it to Hermes only with approval, with `trust: untrusted`, because the API also manages Rank Tracker projects and Keywords Explorer lists [S:ahrefs-api-intro].
+- MCP: Ahrefs hosts a Streamable HTTP server at `https://api.ahrefs.com/mcp/mcp` for Lite plans and up. Connecting runs an OAuth consent and creates an MCP-scoped key with a default limit of 200,000 units a month; MCP calls spend the same units as the API [S:ahrefs-mcp]. Connect it only with the user's approval, and have the agent ask before every tool call that writes or spends, because the API also manages Rank Tracker projects and Keywords Explorer lists [S:ahrefs-api-intro].
 
 ## Units (read before every pull)
 - Cost per request is `max(50, per-row cost x rows)`. Per-row cost is the sum of every unique field in `select`, `where`, and `order_by`; most fields cost 1 unit, some 5 or 10. Cached responses cost nothing [S:ahrefs-api-limits].
@@ -33,7 +32,7 @@ Don't use for: your own clicks, impressions, or indexing (`search-console`), cra
 - Default rate limit is 60 requests a minute; HTTP 429 means slow down [S:ahrefs-api-intro].
 
 ## How to Run
-Set `S=<skill_dir>/scripts` from `skill_view`; run from the engagement folder with `terminal`.
+Set `S` to this skill's `scripts` folder and run these from the engagement folder in a shell.
 
 | Command | Does |
 |---|---|
@@ -62,7 +61,7 @@ Set `S=<skill_dir>/scripts` from `skill_view`; run from the engagement folder wi
 - Domain Rating is not a Google metric. Never present it as one.
 
 ## Verification
-- `terminal(command="cd $S && pytest -q")` passes.
+- `cd $S && pytest -q` passes.
 - Free smoke check with a key: `python3 $S/ahrefs_api.py get site-explorer/domain-rating -p target=firehose.com -p date=<today> --free-only` exits 0 with `"status": 200`.
 - Read the changelog on every source review [S:ahrefs-api-changelog].
 
