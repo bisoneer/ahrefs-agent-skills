@@ -1,4 +1,4 @@
-# ahrefs
+# ahrefs-agent-skills
 
 An unofficial agent skill (`SKILL.md`) for Ahrefs, for any AI agent that reads `SKILL.md` files or Agent Plugins packages: Claude Code, Codex, Cursor, Hermes Agent, and others. It is the `ahrefs` tool skill for [aeo-seo](https://github.com/jbrck/aeo-seo): it pulls Ahrefs data into files the aeo-seo skills read. It works on its own too. Every claim about how Ahrefs behaves cites Ahrefs's own documentation, and a checker flags when those pages change.
 
@@ -20,28 +20,28 @@ Claude Code, from the `aeo-seo` marketplace:
 
 ```
 /plugin marketplace add jbrck/aeo-seo
-/plugin install ahrefs@aeo-seo
+/plugin install ahrefs-agent-skills@aeo-seo
 ```
 
 Hermes Agent:
 
 ```bash
-hermes plugins install jbrck/ahrefs --no-enable
-hermes plugins enable ahrefs
+hermes plugins install jbrck/ahrefs-agent-skills --no-enable
+hermes plugins enable ahrefs-agent-skills
 ```
 
-Cursor loads Agent Plugins packages. Install from the Customize page, or clone the repo into `~/.cursor/plugins/local/ahrefs` to load it locally.
+Cursor loads Agent Plugins packages. Install from the Customize page, or clone the repo into `~/.cursor/plugins/local/ahrefs-agent-skills` to load it locally.
 
-Plugin loaders may prefix skill names with the plugin name (for example `ahrefs:ahrefs`). Cross-references in `related_skills` use the bare skill name.
+Plugin loaders may prefix skill names with the plugin name (for example `ahrefs-agent-skills:ahrefs`). Cross-references in `related_skills` use the bare skill name.
 
 ### As plain skills
 
 For any agent that reads `SKILL.md` folders. Symlinks keep the skills current with `git pull`:
 
 ```bash
-git clone https://github.com/jbrck/ahrefs.git ~/ahrefs
+git clone https://github.com/jbrck/ahrefs-agent-skills.git ~/ahrefs-agent-skills
 mkdir -p ~/.agents/skills
-ln -s ~/ahrefs/skills/* ~/.agents/skills/
+ln -s ~/ahrefs-agent-skills/skills/* ~/.agents/skills/
 ```
 
 | Agent | Skills folder |
@@ -49,7 +49,7 @@ ln -s ~/ahrefs/skills/* ~/.agents/skills/
 | Codex | `~/.agents/skills/` |
 | Cursor | `~/.agents/skills/`, `~/.cursor/skills/`, or `~/.claude/skills/` |
 | Claude Code | `~/.claude/skills/` |
-| Hermes Agent | add `~/ahrefs/skills` to `skills.external_dirs` |
+| Hermes Agent | add `~/ahrefs-agent-skills/skills` to `skills.external_dirs` |
 | Anything else | whatever folder it reads skills from, or point it at `skills/` |
 
 ## Keeping it current
