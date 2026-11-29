@@ -6,7 +6,7 @@ An unofficial agent skill (`SKILL.md`) for Ahrefs, for any AI agent that reads `
 
 | Skill | Use it when |
 |---|---|
-| `ahrefs` | Pulling Ahrefs keywords, backlinks, SERPs, or Brand Radar data, with a unit estimate first |
+| [`ahrefs`](skills/ahrefs/SKILL.md) | Pulling Ahrefs keywords, backlinks, SERPs, or Brand Radar data, with a unit estimate first |
 
 You need your own Ahrefs account or licence. The script reads credentials from environment variables and never stores them. It is Python 3 standard library only, with offline tests next to it.
 
