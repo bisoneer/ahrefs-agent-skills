@@ -1,6 +1,6 @@
-# aeo-seo-ahrefs
+# ahrefs
 
-An agent skill (`SKILL.md`) for Ahrefs, for any AI agent that reads `SKILL.md` files or Agent Plugins packages: Claude Code, Codex, Cursor, Hermes Agent, and others. It is the `ahrefs` tool skill for [aeo-seo](https://github.com/jbrck/aeo-seo): it pulls Ahrefs data into files the aeo-seo skills read. It works on its own too. Every claim about how Ahrefs behaves cites Ahrefs's own documentation, and a checker flags when those pages change.
+An unofficial agent skill (`SKILL.md`) for Ahrefs, for any AI agent that reads `SKILL.md` files or Agent Plugins packages: Claude Code, Codex, Cursor, Hermes Agent, and others. It is the `ahrefs` tool skill for [aeo-seo](https://github.com/jbrck/aeo-seo): it pulls Ahrefs data into files the aeo-seo skills read. It works on its own too. Every claim about how Ahrefs behaves cites Ahrefs's own documentation, and a checker flags when those pages change.
 
 ## Skill
 
@@ -20,28 +20,28 @@ Claude Code, from the `aeo-seo` marketplace:
 
 ```
 /plugin marketplace add jbrck/aeo-seo
-/plugin install aeo-seo-ahrefs@aeo-seo
+/plugin install ahrefs@aeo-seo
 ```
 
 Hermes Agent:
 
 ```bash
-hermes plugins install jbrck/aeo-seo-ahrefs --no-enable
-hermes plugins enable aeo-seo-ahrefs
+hermes plugins install jbrck/ahrefs --no-enable
+hermes plugins enable ahrefs
 ```
 
-Cursor loads Agent Plugins packages. Install from the Customize page, or clone the repo into `~/.cursor/plugins/local/aeo-seo-ahrefs` to load it locally.
+Cursor loads Agent Plugins packages. Install from the Customize page, or clone the repo into `~/.cursor/plugins/local/ahrefs` to load it locally.
 
-Plugin loaders may prefix skill names with the plugin name (for example `aeo-seo-ahrefs:ahrefs`). Cross-references in `related_skills` use the bare skill name.
+Plugin loaders may prefix skill names with the plugin name (for example `ahrefs:ahrefs`). Cross-references in `related_skills` use the bare skill name.
 
 ### As plain skills
 
 For any agent that reads `SKILL.md` folders. Symlinks keep the skills current with `git pull`:
 
 ```bash
-git clone https://github.com/jbrck/aeo-seo-ahrefs.git ~/aeo-seo-ahrefs
+git clone https://github.com/jbrck/ahrefs.git ~/ahrefs
 mkdir -p ~/.agents/skills
-ln -s ~/aeo-seo-ahrefs/skills/* ~/.agents/skills/
+ln -s ~/ahrefs/skills/* ~/.agents/skills/
 ```
 
 | Agent | Skills folder |
@@ -49,7 +49,7 @@ ln -s ~/aeo-seo-ahrefs/skills/* ~/.agents/skills/
 | Codex | `~/.agents/skills/` |
 | Cursor | `~/.agents/skills/`, `~/.cursor/skills/`, or `~/.claude/skills/` |
 | Claude Code | `~/.claude/skills/` |
-| Hermes Agent | add `~/aeo-seo-ahrefs/skills` to `skills.external_dirs` |
+| Hermes Agent | add `~/ahrefs/skills` to `skills.external_dirs` |
 | Anything else | whatever folder it reads skills from, or point it at `skills/` |
 
 ## Keeping it current
