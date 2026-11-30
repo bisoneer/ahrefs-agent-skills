@@ -1,16 +1,24 @@
 # ahrefs-agent-skills
 
-An unofficial agent skill (`SKILL.md`) for Ahrefs, for any AI agent that reads `SKILL.md` files or Agent Plugins packages: Claude Code, Codex, Cursor, Hermes Agent, and others. It is the `ahrefs` tool skill for [aeo-seo](https://github.com/jbrck/aeo-seo): it pulls Ahrefs data into files the aeo-seo skills read. It works on its own too. Every claim about how Ahrefs behaves cites Ahrefs's own documentation, and a checker flags when those pages change.
+## What this does, in plain English
 
-## Skill
+Ahrefs is a paid online service with a large database of which websites link to which, what people type into search engines, and roughly how much traffic each site gets. Its numbers are Ahrefs' own estimates, not Google's.
 
-| Skill | Use it when |
+This skill teaches an AI assistant that can work on your computer, such as Claude Code, Cursor, Codex, or Hermes Agent, how to use Ahrefs for you. It pulls that data for you, says how much of your monthly allowance a request will use before it runs, and saves the results so the other skills can use them. You need a paid Ahrefs plan that includes API access, and an API key from your Ahrefs account settings.
+
+It is an add-on for [aeo-seo](https://github.com/jbrck/aeo-seo), a collection of skills for getting a business found in Google and in AI answers, but it also works on its own. It is not made or endorsed by the company behind Ahrefs.
+
+## What the skill does
+
+| Skill | What it does |
 |---|---|
-| [`ahrefs`](skills/ahrefs/SKILL.md) | Pulling Ahrefs keywords, backlinks, SERPs, or Brand Radar data, with a unit estimate first |
+| [`ahrefs`](skills/ahrefs/SKILL.md) | Pulls data from Ahrefs, a paid service that estimates which websites link to yours and what people search for, and keeps track of how much each request costs. |
 
-You need your own Ahrefs account or licence. The script reads credentials from environment variables and never stores them. It is Python 3 standard library only, with offline tests next to it.
+Your API key is read from a setting on your own computer (an environment variable called `AHREFS_API_KEY`) and is never saved in a file. The script needs only Python 3 and has its own tests.
 
 ## How these skills are built
+
+In short: every fact about Google, AI companies, or a vendor links to the official page it came from, and the repo re-checks those pages so the skills get fixed when the facts change.
 
 - Every claim about how a search engine, AI system, or vendor behaves cites the page it came from: `[S:<id>]` in the skill, resolved in `sources/registry.json` with the date the page was last checked.
 - `tools/check_sources.py` re-fetches every source and flags pages that changed or moved, so the skills are re-read when the documentation they rest on changes.
@@ -19,6 +27,8 @@ You need your own Ahrefs account or licence. The script reads credentials from e
 - The skill and script were written for this repository; see [NOTICE.md](NOTICE.md).
 
 ## Install
+
+In short: one command adds it to Claude Code or Hermes Agent. For other AI assistants, copy or link the `skills` folder to wherever that assistant looks for skills.
 
 The skills follow the open [Agent Skills](https://agentskills.io/specification) format, one `skills/<name>/SKILL.md` folder each, and the repo root is an [Agent Plugins](https://agent-plugins.org/) 1.0.0 package (`plugin.json`), so any agent that reads either format can use them. Nothing here is tied to one agent.
 
@@ -62,6 +72,8 @@ ln -s ~/ahrefs-agent-skills/skills/* ~/.agents/skills/
 
 ## Keeping it current
 
+In short: these commands re-check the official pages the skills rely on and run the tests. Run them before using the skills for client work.
+
 ```bash
 python3 tools/check_sources.py
 python3 tools/check_sources.py --update
@@ -72,6 +84,8 @@ pytest -q
 `check_sources.py` prints SAME, CHANGED, MOVED, NEW, ERROR, or MANUAL per source and exits 1 when anything needs a look. For each CHANGED source, re-read the page, fix what the skill no longer gets right, and note it in `CHANGELOG.md`.
 
 ## Development
+
+In short: for people changing the skills. These commands install the test tools and check every skill against the repo's rules.
 
 ```bash
 python3 -m pip install -r requirements-dev.txt

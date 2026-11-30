@@ -5,12 +5,14 @@ license: MIT
 compatibility: An Ahrefs API key in AHREFS_API_KEY (API-eligible plan); Python 3 (standard library); web access.
 metadata:
   author: Justin Brock (jbrck)
-  version: 0.2.0
+  version: 0.2.1
   tags: seo, ahrefs, backlinks, keywords, competitors, brand-radar, api, mcp
   related_skills: query-research, content-opportunities, search-program, ai-answer-audit
 ---
 
 # Ahrefs
+
+**In plain terms:** Pulls data from Ahrefs, a paid service that estimates which websites link to yours and what people search for, and keeps track of how much each request costs.
 
 Pulls Ahrefs data (organic keywords, top pages, backlinks, keyword metrics, SERPs, Brand Radar AI mentions) and logs what each request cost. Ahrefs numbers are Ahrefs' own estimates. Domain Rating, URL Rating, traffic, and keyword difficulty are vendor metrics, not Google data. Use them for direction and competitor context; when they disagree with Search Console or server logs, first-party data wins.
 
