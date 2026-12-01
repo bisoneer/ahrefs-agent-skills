@@ -1,6 +1,6 @@
 {
   "name": "ahrefs-agent-skills",
-  "version": "0.4.3",
+  "version": "0.4.4",
   "description": "Ahrefs skill for AI agents: API v3 pulls with unit tracking. Tool skill for ai-seo.",
   "author": {
     "name": "Justin Brock",
