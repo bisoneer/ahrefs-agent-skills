@@ -14,7 +14,7 @@
       "final_url": "https://docs.ahrefs.com/en/api/docs/introduction",
       "last_updated": null,
       "fingerprint": "sha256:64e1a44d9806959e",
-      "checked_on": "2026-11-28"
+      "checked_on": "2026-11-30"
     },
     {
       "id": "ahrefs-api-limits",
@@ -29,7 +29,7 @@
       "final_url": "https://docs.ahrefs.com/en/api/docs/limits-consumption",
       "last_updated": null,
       "fingerprint": "sha256:3fa8907befa69bf1",
-      "checked_on": "2026-11-28"
+      "checked_on": "2026-11-30"
     },
     {
       "id": "ahrefs-api-free-tests",
@@ -44,7 +44,7 @@
       "final_url": "https://docs.ahrefs.com/en/api/docs/free-test-queries",
       "last_updated": null,
       "fingerprint": "sha256:457444b8def2786d",
-      "checked_on": "2026-11-28"
+      "checked_on": "2026-11-30"
     },
     {
       "id": "ahrefs-api-filter-syntax",
@@ -59,7 +59,7 @@
       "final_url": "https://docs.ahrefs.com/en/api/docs/filter-syntax",
       "last_updated": null,
       "fingerprint": "sha256:87964aaafb719dcf",
-      "checked_on": "2026-11-28"
+      "checked_on": "2026-11-30"
     },
     {
       "id": "ahrefs-api-changelog",
@@ -73,8 +73,8 @@
       ],
       "final_url": "https://docs.ahrefs.com/en/api/docs/changelog",
       "last_updated": null,
-      "fingerprint": "sha256:08e429b0a196885c",
-      "checked_on": "2026-11-28"
+      "fingerprint": "sha256:0ac2c3abf4b7e5fa",
+      "checked_on": "2026-11-30"
     },
     {
       "id": "ahrefs-mcp",
@@ -90,7 +90,7 @@
       "final_url": "https://docs.ahrefs.com/en/mcp/docs/introduction",
       "last_updated": null,
       "fingerprint": "sha256:948157d3a61d6d93",
-      "checked_on": "2026-11-28"
+      "checked_on": "2026-11-30"
     }
   ]
 }
