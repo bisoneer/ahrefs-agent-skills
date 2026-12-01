@@ -6,7 +6,7 @@ Ahrefs is a paid online service with a large database of which websites link to 
 
 This skill teaches an AI assistant that can work on your computer, such as Claude Code, Cursor, Codex, or Hermes Agent, how to use Ahrefs for you. It pulls that data for you, says how much of your monthly allowance a request will use before it runs, and saves the results so the other skills can use them. You need a paid Ahrefs plan that includes API access, and an API key from your Ahrefs account settings.
 
-It is an add-on for [aeo-seo](https://github.com/jbrck/aeo-seo), a collection of skills for getting a business found in Google and in AI answers, but it also works on its own. It is not made or endorsed by the company behind Ahrefs.
+It is an add-on for [ai-seo](https://github.com/jbrck/ai-seo), a collection of skills for getting a business found in Google and in AI answers, but it also works on its own. It is not made or endorsed by the company behind Ahrefs.
 
 ## What the skill does
 
@@ -34,11 +34,11 @@ The skills follow the open [Agent Skills](https://agentskills.io/specification) 
 
 ### As a plugin
 
-Claude Code, from the `aeo-seo` marketplace:
+Claude Code, from the `ai-seo` marketplace:
 
 ```
-/plugin marketplace add jbrck/aeo-seo
-/plugin install ahrefs-agent-skills@aeo-seo
+/plugin marketplace add jbrck/ai-seo
+/plugin install ahrefs-agent-skills@ai-seo
 ```
 
 Hermes Agent:
