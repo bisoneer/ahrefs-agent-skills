@@ -1,7 +1,5 @@
 # ahrefs-agent-skills
 
-## What this does, in plain English
-
 Ahrefs is a paid online service with a large database of which websites link to which, what people type into search engines, and roughly how much traffic each site gets. Its numbers are Ahrefs' own estimates, not Google's.
 
 This skill teaches an AI assistant that can work on your computer, such as Claude Code, Cursor, Codex, or Hermes Agent, how to use Ahrefs for you. It pulls that data for you, says how much of your monthly allowance a request will use before it runs, and saves the results so the other skills can use them. You need a paid Ahrefs plan that includes API access, and an API key from your Ahrefs account settings.
