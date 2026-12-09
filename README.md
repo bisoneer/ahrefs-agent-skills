@@ -4,7 +4,7 @@ Ahrefs is a paid online service with a large database of which websites link to 
 
 This skill teaches an AI assistant that can work on your computer, such as Claude Code, Cursor, Codex, or Hermes Agent, how to use Ahrefs for you. It pulls that data for you, says how much of your monthly allowance a request will use before it runs, and saves the results so the other skills can use them. You need a paid Ahrefs plan that includes API access, and an API key from your Ahrefs account settings.
 
-It is an add-on for [ai-seo](https://github.com/jbrck/ai-seo), a collection of skills for getting a business found in Google and in AI answers, but it also works on its own. It is not made or endorsed by the company behind Ahrefs.
+It is an add-on for [ai-seo](https://github.com/bisoneer/ai-seo), a collection of skills for getting a business found in Google and in AI answers, but it also works on its own. It is not made or endorsed by the company behind Ahrefs.
 
 ## What the skill does
 
@@ -35,14 +35,14 @@ The skills follow the open [Agent Skills](https://agentskills.io/specification) 
 Claude Code, from the `ai-seo` marketplace:
 
 ```
-/plugin marketplace add jbrck/ai-seo
+/plugin marketplace add bisoneer/ai-seo
 /plugin install ahrefs-agent-skills@ai-seo
 ```
 
 Hermes Agent:
 
 ```bash
-hermes plugins install jbrck/ahrefs-agent-skills --no-enable
+hermes plugins install bisoneer/ahrefs-agent-skills --no-enable
 hermes plugins enable ahrefs-agent-skills
 ```
 
@@ -55,7 +55,7 @@ Plugin loaders may prefix skill names with the plugin name (for example `ahrefs-
 For any agent that reads `SKILL.md` folders. Symlinks keep the skills current with `git pull`:
 
 ```bash
-git clone https://github.com/jbrck/ahrefs-agent-skills.git ~/ahrefs-agent-skills
+git clone https://github.com/bisoneer/ahrefs-agent-skills.git ~/ahrefs-agent-skills
 mkdir -p ~/.agents/skills
 ln -s ~/ahrefs-agent-skills/skills/* ~/.agents/skills/
 ```

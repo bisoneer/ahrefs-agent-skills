@@ -5,10 +5,10 @@
   "description": "Ahrefs skill for AI agents: API v3 pulls with unit tracking. Tool skill for ai-seo.",
   "author": {
     "name": "Justin Brock",
-    "url": "https://github.com/jbrck"
+    "url": "https://github.com/bisoneer"
   },
-  "homepage": "https://github.com/jbrck/ahrefs-agent-skills",
-  "repository": "https://github.com/jbrck/ahrefs-agent-skills",
+  "homepage": "https://github.com/bisoneer/ahrefs-agent-skills",
+  "repository": "https://github.com/bisoneer/ahrefs-agent-skills",
   "license": "MIT",
   "keywords": [
     "seo",
