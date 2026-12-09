@@ -4,7 +4,7 @@ description: "Use when pulling Ahrefs data by API or MCP. Count units."
 license: MIT
 compatibility: An Ahrefs API key in AHREFS_API_KEY (API-eligible plan); Python 3 (standard library); web access.
 metadata:
-  author: Justin Brock (jbrck)
+  author: bisoneer
   version: 0.2.1
   tags: seo, ahrefs, backlinks, keywords, competitors, brand-radar, api, mcp
   related_skills: query-research, content-opportunities, search-program, ai-answer-audit
