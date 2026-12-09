@@ -4,7 +4,7 @@
   "version": "0.4.6",
   "description": "Ahrefs skill for AI agents: API v3 pulls with unit tracking. Tool skill for ai-seo.",
   "author": {
-    "name": "Justin Brock",
+    "name": "bisoneer",
     "url": "https://github.com/bisoneer"
   },
   "homepage": "https://github.com/bisoneer/ahrefs-agent-skills",
